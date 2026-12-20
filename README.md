@@ -17,8 +17,7 @@ as of right now this is using sway for right now but the concept is it going to 
 
 
 # things allready added
-* add chromium (ungoogled) and firefox browsers for people who want to use browsers without reinstalling (firefox and ungoogled chromium via flatpak)
-* add support for flatpak, the flatpak repo and bazaar app store included also
+* Flatpak support. See [Installing Flatpak apps](#installing-flatpak-apps) for Bazaar, Flatseal, Firefox, and Ungoogled Chromium.
 * sway as the desktop compositor (since kwin is prob a headache to work on de other then plasma sadly)
 * remove x11 (since most of the features require wayland)
 
@@ -28,9 +27,32 @@ karos is under the GNU GPL version 3 (`LICENSE`). karos own files
 are GPL-2.0-or-later. `NOTICE` lists the parts that come from other people
 and their licenses.
 
-# building
-make sure you have the live-tools debian package installed on host
-please make sure you dont use sudo when making the config
-config gen command (lb config)
-building iso is (sudo lb build)
-and clean (sudo lb clean)
+# Building
+
+Install `live-build` on a Debian build host.
+
+```sh
+sudo apt update
+sudo apt install live-build
+```
+
+From the repository root, run `lb config` as your regular user, then build the ISO.
+
+```sh
+lb config
+sudo lb build
+```
+
+The ISO is saved as `live-image-amd64.hybrid.iso` in the repository root. Run `sudo lb clean` to clean up before rebuilding.
+
+# Installing Flatpak apps
+
+After booting Kar OS, connect to the internet and run this command in a terminal.
+
+```sh
+sudo /usr/local/bin/flatpak-setup
+```
+
+The script adds Flathub and installs Bazaar, Flatseal, Firefox, and Ungoogled Chromium. Once the install finishes, press `Super+B` to open Ungoogled Chromium.
+
+Installations made in the live session are lost on reboot unless persistence is configured. [Debian Live persistence](https://live-team.pages.debian.net/live-manual/html/live-manual/customizing-run-time-behaviours.en.html#persistence)
