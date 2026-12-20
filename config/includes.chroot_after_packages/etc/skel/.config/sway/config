@@ -11,7 +11,7 @@ output * bg /usr/share/backgrounds/default.png fill
 # App shortcuts
 bindsym $mod+Return exec $term
 bindsym $mod+d exec $menu
-bindsym $mod+b exec chromium
+bindsym $mod+b exec flatpak run io.github.ungoogled_software.ungoogled_chromium
 bindsym $mod+Shift+q kill
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+e exec swaymsg exit

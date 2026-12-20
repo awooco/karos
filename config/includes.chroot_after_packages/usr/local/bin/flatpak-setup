@@ -1,4 +1,4 @@
-#!/bin/sh:
+#!/bin/sh
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 flatpak install -y flathub io.github.kolunmi.Bazaar
 flatpak install -y flathub com.github.tchx84.Flatseal
