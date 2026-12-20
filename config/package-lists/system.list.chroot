@@ -1,9 +1,10 @@
 pipewire-audio
 network-manager
-network-manager-gnome
+nm-connection-editor
+network-manager-applet
 polkitd
 seatd
-xfce-taskmanager
+xfce4-taskmanager
 sway
 swaybg
 foot
@@ -11,3 +12,4 @@ wofi
 waybar
 fonts-font-awesome
 xdg-desktop-portal-wlr
+flatpak

@@ -4,6 +4,7 @@ rewriten based on the live-boot package that debian provides
 so this is also debian based but as of right now its only the testing version
 but i will move back to stable as this is little more stable
 as of right now this is using sway for right now but the concept is it going to be effecient on system and really lightweight whille keeping it feature rich like adding android apps
+
 [releases](md/releases.md)
 
 # future planning for future updates
@@ -16,8 +17,8 @@ as of right now this is using sway for right now but the concept is it going to 
 
 
 # things allready added
-* add chromium and firefox browsers for people who want to use browsers without reinstalling (firefox-esr and chromium)
-* add support for flatpak and flatpak repo included also
+* add chromium (ungoogled) and firefox browsers for people who want to use browsers without reinstalling (firefox and ungoogled chromium via flatpak)
+* add support for flatpak, the flatpak repo and bazaar app store included also
 * sway as the desktop compositor (since kwin is prob a headache to work on de other then plasma sadly)
 * remove x11 (since most of the features require wayland)
 
