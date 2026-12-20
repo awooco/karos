@@ -22,3 +22,10 @@ but i will move back to stable as this is little more stable
 karos is under the GNU GPL version 3 (`LICENSE`). karos own files
 are GPL-2.0-or-later. `NOTICE` lists the parts that come from other people
 and their licenses.
+
+# building
+make sure you have the live-tools debian package installed on host
+please make sure you dont use sudo when making the config
+config gen command (lb config)
+building iso is (sudo lb build)
+and clean (sudo lb clean)
