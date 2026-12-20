@@ -1,18 +1,24 @@
-/_build/
-/_cache
-/_state/
+/build/
+/cache
+/state/
 /out/
 /downloads
-
+/chroot
+/binary
 *.build
 *.buildinfo
 *.changes
 *.deb
 *.dsc
 *.iso
-*.tar.*
+*.tar.
 *.udeb
-
+*.contents
+*.files
+*.live
+*.modified_timestamps
+*.install
+*.packages
 /keys/private/
 
 
