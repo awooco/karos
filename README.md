@@ -39,7 +39,7 @@ sudo apt install live-build
 From the repository root, run `lb config` as your regular user, then build the ISO.
 
 ```sh
-lb config --apt-recommends --debian-installer false (since we use some features that may not work and will cause issues)
+lb config (flags are in the auto folder in a "config" file)
 sudo lb build 
 
 ```

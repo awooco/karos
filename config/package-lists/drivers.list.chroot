@@ -1,0 +1,4 @@
+firmware-amd-graphics
+libgl1-mesa-dri
+libegl-mesa0
+mesa-va-drivers

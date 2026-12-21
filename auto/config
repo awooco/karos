@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+MAIN_MIRROR="http://deb.debian.org/debian"
+SEC_MIRROR="http://security.debian.org/debian-security"
+
+lb config noauto \
+    --distribution trixie \
+    --archive-areas "main contrib non-free-firmware" \
+    --parent-archive-areas "main contrib non-free-firmware" \
+    --mirror-bootstrap "$MAIN_MIRROR" \
+    --mirror-chroot "$MAIN_MIRROR" \
+    --mirror-chroot-security "$SEC_MIRROR" \
+    --mirror-binary "$MAIN_MIRROR" \
+    --mirror-binary-security "$SEC_MIRROR" \
+    --debian-installer none \
+    --apt-recommends false \
+    "${@}"

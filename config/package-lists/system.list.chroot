@@ -13,3 +13,6 @@ waybar
 fonts-font-awesome
 xdg-desktop-portal-wlr
 flatpak
+mesa-vulkan-drivers
+mesa-utils
+xwayland
