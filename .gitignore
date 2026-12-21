@@ -25,11 +25,12 @@
 *.modified_timestamps
 *.install
 *.packages
-
-
+*.lock
+*.chroot.installed_tmp_pkgs
 *.deb
 !config/packages.chroot/*.deb
 
 
 /keys/private/
 __pycache__/
+

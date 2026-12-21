@@ -39,11 +39,18 @@ sudo apt install live-build
 From the repository root, run `lb config` as your regular user, then build the ISO.
 
 ```sh
-lb config
-sudo lb build
+lb config --apt-recommends --debian-installer false (since we use some features that may not work and will cause issues)
+sudo lb build 
+
 ```
 
-The ISO is saved as `live-image-amd64.hybrid.iso` in the repository root. Run `sudo lb clean` to clean up before rebuilding.
+The ISO is saved as `live-image-amd64.hybrid.iso` in the repository root. Run 
+```sh
+sudo lb clean
+incase of intrupted stop run
+sudo lb clean --binary --chroot
+``` 
+to clean up before rebuilding.
 
 # Installing Flatpak apps
 
