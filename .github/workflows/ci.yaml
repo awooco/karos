@@ -1,88 +1,72 @@
-name: CI
+name: Build Debian Live ISO & Release
 
 on:
   push:
-    branches: [ main ]
-    tags: [ '*' ]
-  pull_request:
-  schedule:
-    - cron: '30 2 */10 * *'
+    branches:
+      - main
+    paths-ignore:
+      - 'README.md'
+      - '.gitignore'
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+permissions:
+  contents: write
 
 jobs:
-  build:
+  build-iso:
     runs-on: ubuntu-latest
 
-    container:
-      image: debian:latest
-      volumes:
-        - /proc:/proc
-      options: --privileged
-
     steps:
-      - uses: actions/checkout@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Set environment variables
+      - name: Install live-build and dependencies
         run: |
-          echo REPO=$(pwd) >> ${GITHUB_ENV}
-          echo LB=$(pwd)/live-build >> ${GITHUB_ENV}
+          sudo apt-get update
+          sudo apt-get install -y live-build debootstrap xorriso isolinux syslinux-common
 
-      - name: Install dependencies
+      - name: Configure and Build ISO
         run: |
-          apt update
-          apt install -y live-build git
+          sudo lb clean
+          if [ -f "./auto/config" ]; then
+            sudo lb config
+          else
+            sudo lb config --distribution bookworm --archive-areas "main contrib non-free non-free-firmware"
+          fi
+          sudo lb build
 
-      - name: Create live-build directory structure
+      - name: Rename ISO with timestamp and short SHA
+        id: vars
         run: |
-          mkdir ${LB}
-          cd ${LB}
-          lb config
+          ISO_FILE=$(ls *.iso | head -n 1)
+          if [ -z "$ISO_FILE" ]; then
+            echo "No ISO file found! Build failed."
+            exit 1
+          fi
+          
+          SHORT_SHA=$(git rev-parse --short HEAD)
+          DATE_STR=$(date +'%Y.%m.%d-%H%M')
+          NEW_NAME="debian-live-${DATE_STR}-${SHORT_SHA}.iso"
+          TAG_NAME="build-${DATE_STR}-${SHORT_SHA}"
+          
+          mv "$ISO_FILE" "$NEW_NAME"
+          sha256sum "$NEW_NAME" > "${NEW_NAME}.sha256"
+          
+          echo "iso_name=$NEW_NAME" >> $GITHUB_OUTPUT
+          echo "sha_name=${NEW_NAME}.sha256" >> $GITHUB_OUTPUT
+          echo "tag_name=$TAG_NAME" >> $GITHUB_OUTPUT
 
-      - name: Adjust live-build configuration
-        run: |
-          cp -vr ${REPO}/config/* ${LB}/config/
-
-      - name: Building
-        run: |
-          cd ${LB}
-          lb build
-
-      - name: Uploading ISO 
-        uses: actions/upload-artifact@v3
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
         with:
-          name: debian-amd64.iso
-          path: ${{ env.LB }}/live-image-amd64.hybrid.iso
-          if-no-files-found: error
-
-      - name: Mount ISO to extract required files (filesystem.squashfs, vmlinuz, initrd.img)
-        run: |
-          mkdir ${LB}/tmp/
-          mount -o loop ${LB}/live-image-amd64.hybrid.iso ${LB}/tmp
-
-      - name: Uploading vmlinuz
-        uses: actions/upload-artifact@v3
-        with:
-          name: vmlinuz
-          path: |
-            ${{ env.LB }}/tmp/live/vmlinuz
-          if-no-files-found: error
-
-      - name: Uploading initrd.img
-        uses: actions/upload-artifact@v3
-        with:
-          name: initrd.img
-          path: |
-            ${{ env.LB }}/tmp/live/initrd.img
-          if-no-files-found: error
-
-      - name: Uploading filesystem.squashfs
-        uses: actions/upload-artifact@v3
-        with:
-          name: filesystem.squashfs
-          path: |
-            ${{ env.LB }}/tmp/live/filesystem.squashfs
-          if-no-files-found: error
-
+          tag_name: ${{ steps.vars.outputs.tag_name }}
+          name: "Debian Live Build (${{ steps.vars.outputs.tag_name }})"
+          body: |
+            Automated Debian Live ISO build triggered by commit `${{ github.sha }}`.
+            
+            **Commit Message:**
+            > ${{ github.event.head_commit.message }}
+          files: |
+            ${{ steps.vars.outputs.iso_name }}
+            ${{ steps.vars.outputs.sha_name }}
+          draft: false
+          prerelease: false
