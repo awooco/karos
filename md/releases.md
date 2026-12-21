@@ -8,7 +8,7 @@
 0.6 fixed autologin issues with live user with not way to fix it
 0.7 updated readme.md and .gitignore
 0.8 added ATI Mobility Radeon HD 3200 and ATI Radeon HD 3200 drivers (for someone i know who needs the drivers for the 2009 era laptop they have)
-
+0.9 added an better display and autostart sway feature
 
 # future updates
 will add drivers for broadcom wifi

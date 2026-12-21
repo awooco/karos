@@ -15,6 +15,17 @@ as of right now this is using sway for right now but the concept is it going to 
 * and more (readme will be updated)
 * add android app support based upon waydroid without google play due to not being open source but might add microg support
 
+# quitting out of sway
+* to exit sway press the start/option key, shift and e key
+* to quit out of sway incase you want go to cli
+* to reopen sway just type in "sway" or reboot system
+
+# launching apps
+* to open an app simply press and hold
+* start/option key and d key
+
+# to quit an app
+* press and hold start/option key, shift, and q key
 
 # things allready added
 * Flatpak support. See [Installing Flatpak apps](#installing-flatpak-apps) for Bazaar, Flatseal, Firefox, and Ungoogled Chromium.
