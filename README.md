@@ -12,6 +12,7 @@ and because flatpak apps listed are pre installed during iso build = 3.1gb lol
 [download](http://karos-isos.tklapp.com:8080/latest.iso)
 new changes will be build soon as i push the new changes
 the homelab server does not run when my wifi goes out (thanks spectrum) so just be aware if the download does not start or its really slow
+im also working torrent files so hopefully that can work out
 
 [releases](md/releases.md)
 
