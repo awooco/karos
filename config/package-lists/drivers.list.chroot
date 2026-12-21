@@ -9,4 +9,4 @@ linux-headers-amd64
 broadcom-sta-dkms
 firmware-brcm80211
 firmware-b43-installer
-linux-firmware
+firmware-linux
