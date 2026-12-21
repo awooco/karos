@@ -6,8 +6,8 @@ SEC_MIRROR="http://security.debian.org/debian-security"
 
 lb config noauto \
     --distribution trixie \
-    --archive-areas "main contrib non-free-firmware" \
-    --parent-archive-areas "main contrib non-free-firmware" \
+    --archive-areas "main contrib non-free non-free-firmware" \
+    --parent-archive-areas "main contrib non-free non-free-firmware" \
     --mirror-bootstrap "$MAIN_MIRROR" \
     --mirror-chroot "$MAIN_MIRROR" \
     --mirror-chroot-security "$SEC_MIRROR" \
@@ -15,4 +15,5 @@ lb config noauto \
     --mirror-binary-security "$SEC_MIRROR" \
     --debian-installer none \
     --apt-recommends false \
+    --debootstrap-options "--include=ca-certificates" \
     "${@}"
