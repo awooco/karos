@@ -37,6 +37,8 @@ as of right now this is using sway for right now but the concept is it going to 
 karos is under the GNU GPL version 3 (`LICENSE`). karos own files
 are GPL-2.0-or-later. `NOTICE` lists the parts that come from other people
 and their licenses.
+disclamer this os has non open source drivers the licence files are in the repo
+this is for the broadcom drivers and the radeon gpu drivers
 
 # Building
 

@@ -1,4 +1,11 @@
+# display drivers
 firmware-amd-graphics
 libgl1-mesa-dri
 libegl-mesa0
 mesa-va-drivers
+
+# wifi drivers mostly for broadcom
+linux-headers-amd64
+broadcom-sta-dkms
+firmware-brcm80211
+firmware-b43-installer

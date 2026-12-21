@@ -1,6 +1,9 @@
 # Modifier key (Mod4 = Super / Windows key)
 set $mod Mod4
 
+# Float and center nmgui
+for_window [app_id="nmgui"] floating enable, resize set 420 500, move position center
+
 # Default apps
 set $term foot
 set $menu wofi --show drun
