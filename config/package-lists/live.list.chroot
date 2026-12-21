@@ -2,3 +2,6 @@ live-boot
 live-config
 live-config-systemd
 systemd-sysv
+user-setup
+live-tools
+sudo
