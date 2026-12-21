@@ -6,6 +6,7 @@ set $term foot
 set $menu wofi --show drun
 
 # Wallpaper
+output Virtual-1 mode 1920x1080
 output * bg /usr/share/backgrounds/default.png fill
 
 # App shortcuts
