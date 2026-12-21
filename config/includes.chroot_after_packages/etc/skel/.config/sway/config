@@ -1,9 +1,6 @@
 # Modifier key (Mod4 = Super / Windows key)
 set $mod Mod4
 
-# Float and center nmgui
-for_window [app_id="nmgui"] floating enable, resize set 420 500, move position center
-
 # Default apps
 set $term foot
 set $menu wofi --show drun
@@ -16,6 +13,7 @@ output * bg /usr/share/backgrounds/default.png fill
 bindsym $mod+Return exec $term
 bindsym $mod+d exec $menu
 bindsym $mod+b exec flatpak run io.github.ungoogled_software.ungoogled_chromium
+bindsym $mod+w exec nm-connection-editor
 bindsym $mod+Shift+q kill
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+e exec swaymsg exit
@@ -48,10 +46,16 @@ bindsym $mod+Shift+3 move container to workspace number 3
 bindsym $mod+Shift+4 move container to workspace number 4
 bindsym $mod+Shift+5 move container to workspace number 5
 
-# Top bar (built-in Sway bar)
-bar {
-    position top
-    status_command while date +'%Y-%m-%d %I:%M %p'; do sleep 1; done
-}
+# Status bar & tray applets
+exec waybar
+exec nm-applet --indicator
 
 include /etc/sway/config.d/*
+
+input type:touchpad {
+    tap enabled
+    click_method button_areas
+}
+# Ensure Flatpak apps and icons are always visible to wofi
+exec dbus-update-activation-environment --systemd XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+set $menu env XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}" wofi --show drun --allow-images

@@ -27,6 +27,9 @@ as of right now this is using sway for right now but the concept is it going to 
 # to quit an app
 * press and hold start/option key, shift, and q key
 
+# to open nmgui wifi manager
+* press and hold start/option key and w key
+
 # things allready added
 * Flatpak support. See [Installing Flatpak apps](#installing-flatpak-apps) for Bazaar, Flatseal, Firefox, and Ungoogled Chromium.
 * sway as the desktop compositor (since kwin is prob a headache to work on de other then plasma sadly)

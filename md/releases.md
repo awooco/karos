@@ -11,7 +11,9 @@
 0.9 added an better display and autostart sway feature
 0.10 added an better wifi gui that hopefully it makes it more simple along with the advanced wifi settings for power users and downgraded back to trixie debian base becuase of the 0.8 update needing trixie
 0.11 fixed the new wifi gui, made an apt repo for updates, and create an apt update add broadcom drivers,
+0.12 added an file manager which i thought it was there but got removed, added an better bar (the top thing), an better wifi gui, removed the old nmgui wifi
+0.13 added the flatpak version of kate text editor, added flatpak version of libreoffice, added chromebook drivers, added more intel drivers for display, wifi and chipset, added support for trackpads with natural scroll off for the laptop users!, removed refrences about apt editor (since you can do that easily in cli or terminal), added discover (also from kde plasma) for installing and updating the system, added qt and some kde breeze theme since discover needs it to display correctly and dark mode, added an post install script
 
-
-# future updates
-edit app for configuing apt,
+# things to add in future updates
+* an theme (going to make)
+* custom de (while keeping wayland support prob going to stick with sway as the wayland compsitor)

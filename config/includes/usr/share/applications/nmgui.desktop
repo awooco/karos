@@ -1,8 +1,0 @@
-[Desktop Entry]
-Name=Wi-Fi Manager
-Comment=Connect to Wi-Fi networks
-Exec=/usr/local/bin/nmgui
-Icon=network-wireless
-Terminal=false
-Type=Application
-Categories=Settings;Network;
