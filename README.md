@@ -5,6 +5,14 @@ so this is also debian based but as of right now its only the testing version
 but i will move back to stable as this is little more stable
 as of right now this is using sway for right now but the concept is it going to be effecient on system and really lightweight whille keeping it feature rich like adding android apps
 
+# download link
+since i have to upload to my homelab server
+due to github releases related issues of file size
+and because flatpak apps listed are pre installed during iso build = 3.1gb lol
+[download](http://karos-isos.tklapp.com:8080/latest.iso)
+new changes will be build soon as i push the new changes
+the homelab server does not run when my wifi goes out (thanks spectrum) so just be aware if the download does not start or its really slow
+
 [releases](md/releases.md)
 
 # future planning for future updates
