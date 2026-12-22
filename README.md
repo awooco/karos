@@ -15,6 +15,10 @@ the homelab server does not run when my wifi goes out (thanks spectrum) so just 
 im also working torrent files so hopefully that can work out
 we are currently making an 2nd mirror hosted on an laptop in chile in south america so stay tuned for that!!!!
 
+# incase installer not showing
+run `pkexec calamares`
+in terminal this should open the installer
+
 [releases](md/releases.md)
 
 # future planning for future updates

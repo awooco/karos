@@ -16,7 +16,8 @@
 0.14 replaced sway with labwc hopefully it has working flatpaks, added more wifi driver support for that same era of laptop (acer ferrari one 200 (california))
 added labwc theme tweaks and the menu generator, removed sway and configs for sway removed libreoffice and ungoogled chrome from build iso but keeping it on the flatpak-setup script for later acesss (this update!)
 0.15 fixing issues with the installer (finally) and fixing an issue with the wallpaper not being found (because i added the word local to the file path of the wallpaper settings thinking its in there) fixed terminal file path in the menu.xml and rc.xml files, removed swaybg and replaced that with pcmanfm-qt
-and papirus-icon-theme so we have icons on the desktop now!!!! updated the the testing branch for labwc-tweaks (this update!)
+and papirus-icon-theme so we have icons on the desktop now!!!! updated the the testing branch for labwc-tweaks
+0.16 fixed calamares and desktop issues with right clicking
 
 
 

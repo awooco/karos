@@ -8,7 +8,13 @@ pavucontrol
 
 # System, Auth & Portals
 polkitd
+pkexec
 lxpolkit
+qt6-wayland
+qml6-module-qtquick-window
+qtwayland5
+x11-xserver-utils
+libxcb-cursor0
 seatd
 dbus-user-session
 xdg-user-dirs
@@ -16,7 +22,6 @@ xdg-desktop-portal
 xdg-desktop-portal-wlr
 xdg-desktop-portal-gtk
 layer-shell-qt
-qt6-wayland
 flatpak
 fwupd
 kf6-breeze-icon-theme

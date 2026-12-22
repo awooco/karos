@@ -7,4 +7,4 @@ lxpolkit >/dev/null 2>&1 &
 # 3. Desktop shell & tray applets
 waybar >/dev/null 2>&1 &
 nm-applet --indicator >/dev/null 2>&1 &
-pcmanfm-qt --desktop --set-wallpaper=/usr/share/backgrounds/default.png --wallpaper-mode=stretch &
+pcmanfm-qt --desktop >/dev/null 2>&1 &
