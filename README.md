@@ -9,7 +9,7 @@ as of right now this is using sway for right now but the concept is it going to 
 since i have to upload to my homelab server
 due to github releases related issues of file size
 and because flatpak apps listed are pre installed during iso build = 3.1gb lol
-[download](http://karos-isos.tklapp.com:8080/latest.iso)
+[download](http://karos-isos.tklapp.com:8080/media/)
 new changes will be build soon as i push the new changes
 the homelab server does not run when my wifi goes out (thanks spectrum) so just be aware if the download does not start or its really slow
 im also working torrent files so hopefully that can work out

@@ -17,7 +17,9 @@
 added labwc theme tweaks and the menu generator, removed sway and configs for sway removed libreoffice and ungoogled chrome from build iso but keeping it on the flatpak-setup script for later acesss (this update!)
 0.15 fixing issues with the installer (finally) and fixing an issue with the wallpaper not being found (because i added the word local to the file path of the wallpaper settings thinking its in there) fixed terminal file path in the menu.xml and rc.xml files, removed swaybg and replaced that with pcmanfm-qt
 and papirus-icon-theme so we have icons on the desktop now!!!! updated the the testing branch for labwc-tweaks
-0.16 fixed calamares and desktop issues with right clicking, fixed the base again since it kept thinking it was trixie but i want to use the testing branch, fixed the missing packages for network-manager reorgized things, during building (jamjam7665jam, me) has found an error for flatpak installs not working correctly this is going to be included in the next update the discover app is not affected by this change just the post install apps that happens during building
+0.16 fixed calamares and desktop issues with right clicking, fixed the base again since it kept thinking it was trixie but i want to use the testing branch, fixed the missing packages for network-manager reorgized things.
+0.17 during building jamjam7665jam (me) has found an error for flatpak installs not working correctly this is going to be included in the next update the discover app is not affected by this change just the post install apps that happens during building, replaced pacfm for wallpaper back to swaybg
+because the right click feature is being shit again
 
 
 
