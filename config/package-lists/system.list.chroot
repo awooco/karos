@@ -1,13 +1,22 @@
 # Audio & Networking
+network-manager
+network-manager-applet
+pipewire-audio
+wireplumber
+pipewire-pulse
+pavucontrol
 
 # System, Auth & Portals
 polkitd
 lxpolkit
 seatd
 dbus-user-session
+xdg-user-dirs
 xdg-desktop-portal
 xdg-desktop-portal-wlr
 xdg-desktop-portal-gtk
+layer-shell-qt
+qt6-wayland
 flatpak
 fwupd
 kf6-breeze-icon-theme
@@ -15,21 +24,22 @@ qt6ct
 libpam-systemd
 dbus-x11
 
-
 # Graphics & labwc Desktop
 labwc
 sddm
 mesa-vulkan-drivers
 mesa-utils
 xwayland
-swaybg
 alacritty
 wofi
 waybar
 xfce4-taskmanager
 fonts-font-awesome
 adwaita-icon-theme
-
+libglib2.0-bin
+libxml2-utils
+pcmanfm-qt
+papirus-icon-theme
 
 # Thunar and text editor
 thunar
@@ -42,8 +52,7 @@ thunar-volman
 thunar-archive-plugin
 thunar-media-tags-plugin
 
-
-# app store
+# App Store
 plasma-discover
 plasma-discover-backend-flatpak
 plasma-discover-backend-fwupd

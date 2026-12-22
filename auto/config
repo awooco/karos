@@ -5,7 +5,7 @@ MAIN_MIRROR="http://deb.debian.org/debian"
 SEC_MIRROR="http://security.debian.org/debian-security"
 
 lb config noauto \
-    --distribution trixie \
+    --distribution testing \
     --archive-areas "main contrib non-free non-free-firmware" \
     --parent-archive-areas "main contrib non-free non-free-firmware" \
     --mirror-bootstrap "$MAIN_MIRROR" \
