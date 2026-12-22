@@ -9,6 +9,7 @@ flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/fl
 flatpak install --user -y flathub \
     com.github.tchx84.Flatseal \
     org.mozilla.firefox \
-    org.kde.kate \
+    org.kde.kate
+
 echo "Installation of apps done, please reboot manually."
 sleep 2
