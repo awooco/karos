@@ -1,14 +1,11 @@
 # Audio & Networking
-pipewire-audio
-network-manager
-nm-connection-editor
-network-manager-applet
 
 # System, Auth & Portals
 polkitd
 lxpolkit
 seatd
 dbus-user-session
+xdg-desktop-portal
 xdg-desktop-portal-wlr
 xdg-desktop-portal-gtk
 flatpak
@@ -18,18 +15,21 @@ qt6ct
 libpam-systemd
 dbus-x11
 
-# Graphics & Sway Desktop
+
+# Graphics & labwc Desktop
+labwc
+sddm
 mesa-vulkan-drivers
 mesa-utils
 xwayland
-sway
 swaybg
-foot
+alacritty
 wofi
 waybar
 xfce4-taskmanager
 fonts-font-awesome
 adwaita-icon-theme
+
 
 # Thunar and text editor
 thunar

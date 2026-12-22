@@ -10,8 +10,5 @@ flatpak install --user -y flathub \
     com.github.tchx84.Flatseal \
     org.mozilla.firefox \
     org.kde.kate \
-    org.libreoffice.LibreOffice \
-    io.github.ungoogled_software.ungoogled_chromium
-
 echo "Installation of apps done, please reboot manually."
 sleep 2

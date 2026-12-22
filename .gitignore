@@ -28,6 +28,7 @@
 *.lock
 *.chroot.installed_tmp_pkgs
 *.deb
+*.chroot.installed_tmp_pkgs
 !config/packages.chroot/*.deb
 
 

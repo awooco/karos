@@ -13,6 +13,7 @@ and because flatpak apps listed are pre installed during iso build = 3.1gb lol
 new changes will be build soon as i push the new changes
 the homelab server does not run when my wifi goes out (thanks spectrum) so just be aware if the download does not start or its really slow
 im also working torrent files so hopefully that can work out
+we are currently making an 2nd mirror hosted on an laptop in chile in south america so stay tuned for that!!!!
 
 [releases](md/releases.md)
 

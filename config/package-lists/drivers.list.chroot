@@ -1,12 +1,16 @@
-# display drivers
-firmware-amd-graphics
-libgl1-mesa-dri
-libegl-mesa0
-mesa-va-drivers
+# Networking and wifi drivers
+network-manager
+network-manager-gnome
+wpasupplicant
+rfkill
 
-# wifi drivers
+# Broadcom proprietary driver (builds against kernel headers)
 linux-headers-amd64
 broadcom-sta-dkms
-firmware-brcm80211
-firmware-b43-installer
+
+# Firmware for Intel, Atheros, Realtek, & general hardware
 firmware-linux
+firmware-linux-nonfree
+firmware-iwlwifi
+firmware-atheros
+firmware-realtek
