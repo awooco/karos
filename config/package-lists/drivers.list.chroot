@@ -1,6 +1,6 @@
 # Networking and wifi drivers
-network-manager
-network-manager-gnome
+network-manager-applet
+nm-connection-editor
 wpasupplicant
 rfkill
 
@@ -14,3 +14,10 @@ firmware-linux-nonfree
 firmware-iwlwifi
 firmware-atheros
 firmware-realtek
+
+
+# Audio
+pipewire-audio
+wireplumber
+pipewire-pulse
+pavucontrol

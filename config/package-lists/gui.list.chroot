@@ -1,0 +1,32 @@
+# Graphics & labwc Desktop
+labwc
+sddm
+mesa-vulkan-drivers
+mesa-utils
+xwayland
+alacritty
+wofi
+waybar
+xfce4-taskmanager
+fonts-font-awesome
+adwaita-icon-theme
+libglib2.0-bin
+libxml2-utils
+pcmanfm-qt
+papirus-icon-theme
+
+# Thunar and text editor
+thunar
+tumbler
+ffmpegthumbnailer
+gvfs
+gvfs-backends
+gvfs-fuse
+thunar-volman
+thunar-archive-plugin
+thunar-media-tags-plugin
+
+# App Store
+plasma-discover
+plasma-discover-backend-flatpak
+plasma-discover-backend-fwupd
