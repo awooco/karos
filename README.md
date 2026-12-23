@@ -69,7 +69,8 @@ sudo apt install live-build
 From the repository root, run `lb config` as your regular user, then build the ISO.
 
 ```sh
-lb config (flags are in the auto folder in a "config" file)
+lb config --clean
+the configs for lb config is in the auto folder so no need to add an 30 line command to terminal
 sudo lb build 
 
 ```

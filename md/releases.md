@@ -27,7 +27,7 @@ because the right click feature is being shit again
 1.0.1 fixes an installer issue with emmc and sd card based hard drives when it needs an package but it was not included in the iso installing the "dosfstools" package fixes that issue
 1.1 major update codename sottish foldy adds zram support, an recovery part of the os for reinstalling the os incase of failure that updates using an script
 please backup data before recovering since i dont know the liabilty of the recovery and the recovery mode requires an full reinstall of the os since the added recovery require an new partition that does not work sadly in normal apt updates
-1.1.1 grub changes
+1.1.1 added grub configs and fixed missing packages
 
 
 # things to add in future updates versions
