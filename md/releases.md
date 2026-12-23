@@ -25,8 +25,9 @@ because the right click feature is being shit again
 0.20 fixes an apt issue hopefully this fix should work this is going to be the last update of the 0.xx update 1.0
 1.0 full release as early stable release with basic ass materal color matching that uses matugen to matches via the wallpaper which you can change and fixed the apt update hopefully it works now :skull
 1.0.1 fixes an installer issue with emmc and sd card based hard drives when it needs an package but it was not included in the iso installing the "dosfstools" package fixes that issue
+1.1 major update codename sottish foldy adds zram support, an recovery part of the os for reinstalling the os incase of failure that updates using an script
+please backup data before recovering since i dont know the liabilty of the recovery
 
 
 # things to add in future updates versions
-1.0 full release as early beta and maybe an theme (going to make)
-1.1 custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor)
+2.0 custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor)

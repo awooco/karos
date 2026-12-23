@@ -1,5 +1,5 @@
 # karos
-## codenamed karkar
+## codenamed sottish foldy
 rewriten based on the live-boot package that debian provides
 so this is also debian based but as of right now its only the testing version
 but i will move back to stable as this is little more stable
@@ -82,14 +82,17 @@ sudo lb clean --binary --chroot
 ``` 
 to clean up before rebuilding.
 
-# Installing Flatpak apps
-
+# Installing the full Flatpak apps
+this is if you want the full pack of flatpak apps that is not preinstalled during iso build
+this includes
+* libreoffice
+* ungoogled chromeium browser and firefox
+* flatseal for configuing the flatpak apps
+* kate text editor
+this is to reduce iso size
 After booting Kar OS, connect to the internet and run this command in a terminal.
 
 ```sh
 sudo /usr/local/bin/flatpak-setup
 ```
-
-The script adds Flathub and installs Bazaar, Flatseal, Firefox, and Ungoogled Chromium. Once the install finishes, press `Super+B` to open Ungoogled Chromium.
-
 Installations made in the live session are lost on reboot unless persistence is configured. [Debian Live persistence](https://live-team.pages.debian.net/live-manual/html/live-manual/customizing-run-time-behaviours.en.html#persistence)
