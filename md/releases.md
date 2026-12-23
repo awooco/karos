@@ -23,7 +23,7 @@ because the right click feature is being shit again
 0.18 fixes the wallpaper the installer so it can install
 0.19 adds an app framework based on tarui
 0.20 fixes an apt issue hopefully this fix should work this is going to be the last update of the 0.xx update 1.0
-
+1.0 full release as early stable release with basic ass materal color matching that uses matugen to matches via the wallpaper which you can change and fixed the apt update hopefully it works now :skull
 
 
 
