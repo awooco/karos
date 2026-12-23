@@ -24,7 +24,7 @@ because the right click feature is being shit again
 0.19 adds an app framework based on tarui
 0.20 fixes an apt issue hopefully this fix should work this is going to be the last update of the 0.xx update 1.0
 1.0 full release as early stable release with basic ass materal color matching that uses matugen to matches via the wallpaper which you can change and fixed the apt update hopefully it works now :skull
-
+1.0.1 fixes an installer issue with emmc and sd card based hard drives when it needs an package but it was not included in the iso installing the "dosfstools" package fixes that issue
 
 
 # things to add in future updates versions
