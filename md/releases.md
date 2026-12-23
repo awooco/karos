@@ -20,9 +20,13 @@ and papirus-icon-theme so we have icons on the desktop now!!!! updated the the t
 0.16 fixed calamares and desktop issues with right clicking, fixed the base again since it kept thinking it was trixie but i want to use the testing branch, fixed the missing packages for network-manager reorgized things.
 0.17 during building jamjam7665jam (me) has found an error for flatpak installs not working correctly this is going to be included in the next update the discover app is not affected by this change just the post install apps that happens during building, replaced pacfm for wallpaper back to swaybg
 because the right click feature is being shit again
+0.18 fixes the wallpaper the installer so it can install
+0.19 adds an app framework based on tarui
+0.20 fixes an apt issue hopefully this fix should work this is going to be the last update of the 0.xx update 1.0
 
 
 
-# things to add in future updates
-* an theme (going to make)
-* custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor)
+
+# things to add in future updates versions
+1.0 full release as early beta and maybe an theme (going to make)
+1.1 custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor)

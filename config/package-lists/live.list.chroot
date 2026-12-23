@@ -5,3 +5,4 @@ systemd-sysv
 user-setup
 live-tools
 sudo
+squashfs-tools
