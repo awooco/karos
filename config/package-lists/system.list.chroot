@@ -21,3 +21,5 @@ qt6ct
 libpam-systemd
 dbus-x11
 zram-tools
+curl
+wget
