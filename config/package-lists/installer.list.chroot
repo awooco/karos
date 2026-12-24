@@ -1,4 +1,10 @@
+# calamares installers and crap that it needs 
 calamares
 calamares-settings-debian
 dosfstools
 libc6
+grub-efi-amd64
+efibootmgr
+grub-efi-amd64-bin
+grub-efi-amd64-unsigned
+ucf

@@ -21,8 +21,3 @@ qt6ct
 libpam-systemd
 dbus-x11
 zram-tools
-grub-efi-amd64
-efibootmgr
-grub-efi-amd64-bin
-grub-efi-amd64-unsigned
-ucf

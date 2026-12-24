@@ -16,5 +16,6 @@ lb config noauto \
     --debian-installer none \
     --apt-recommends false \
     --debootstrap-options "--include=ca-certificates" \
-    --bootloaders "grub-efi grub-pc"\
+    --bootloaders "grub-efi" \
+    --iso-volume "DEBIAN_LIVE" \
     "${@}"
