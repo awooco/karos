@@ -1,4 +1,4 @@
-# Graphics & labwc Desktop
+# Graphics & labwc Desktop/themes
 labwc
 sddm
 mesa-vulkan-drivers
@@ -14,7 +14,7 @@ libglib2.0-bin
 libxml2-utils
 swaybg
 inotify-tools
-
+labwc-tweaks
 
 # Thunar and text editor
 thunar
