@@ -49,7 +49,8 @@ because the right click feature is being shit again
 
 1.1 major update codename sottish foldy adds zram support, an recovery part of the os for reinstalling the os incase of failure that updates using an script
 please backup data before recovering since i dont know the liabilty of the recovery and the recovery mode requires an full reinstall of the os since the added recovery require an new partition that does not work sadly in normal apt updates added grub configs and fixed missing packages, fixed conflicted folders that worked during the last build but i guess things happens, fixed an issue with the installer settings.conf file and removed the bad bootloader files and removed the post install flatpak apps that does not work anyway, fixed grub-install command not found since removed from live iso, fixed recovery files not excuteable and wrong place so it gave an not found error, readded the missing isolinux config file which is not importtent for grub but still re-added it back
-1.2 added curl since recovery needs it lol, removed the chromium browser since there is no need for 2 browsers just a waste of space, modifyed flatpak-setup add dark themes, fix the matugen (material you gen) software since it does not work
+1.2 added curl since recovery needs it lol, removed the chromium browser since there is no need for 2 browsers just a waste of space, modifyed flatpak-setup add dark themes, fix the matugen (material you gen) software since it does not work, added wallpaper choser
 
 # things to add in future updates versions
+1.3
 2.0 custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor)

@@ -13,6 +13,8 @@ adwaita-icon-theme
 libglib2.0-bin
 libxml2-utils
 swaybg
+inotify-tools
+
 
 # Thunar and text editor
 thunar
@@ -24,6 +26,7 @@ gvfs-fuse
 thunar-volman
 thunar-archive-plugin
 thunar-media-tags-plugin
+
 
 # App Store
 plasma-discover
