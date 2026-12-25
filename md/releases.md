@@ -53,6 +53,7 @@ please backup data before recovering since i dont know the liabilty of the recov
 1.2.1 small update added an new apt repo
 1.2.2 removed custom apt repo after few attempts
 1.2.3 fully removed the apt repo i tried to custom made so it was not using github for its main source
+1.2.4 fixing theme system since not working lol
 
 # things to add in future updates versions
 1.3
