@@ -17,4 +17,10 @@ no need to use the usb installer
 # exit recovery mode
 run ```sudo reboot``` and just wait until reboots to the lock screen should say the name of the user and not debian live user
 if it still says debian live user then most of the time it either the main os is damaged or just didnt select the right mode
-if the os is damaged then just reinstall in the calamares installer via the popup or start menu and doing that
+if the os is damaged then just reinstall in the calamares installer via the popup or start menu and doing 
+
+
+# recovery setup
+run ```sudo /usr/local/bin/recovery-assistant```
+run ```sudo /usr/local/sbin/setup-reccovery```
+# disclamer might not work since os setups them up during os install

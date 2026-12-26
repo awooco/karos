@@ -62,6 +62,9 @@ please backup data before recovering since i dont know the liabilty of the recov
 
 1.3: added new wallpapers and kept the famous cat wallpapers (of my cat :sob:), added requirements.md, MADE AN WEBSITE!!!!!!!!
 
+1.3.1 fixing wallpaper issues since its broken :sob:
+
+
 # things to add in future updates versions
 
 2.0: custom de (while keeping wayland support prob going to stick with labwc as the wayland compsitor since its really stable)
