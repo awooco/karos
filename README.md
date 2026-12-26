@@ -9,12 +9,11 @@ going to be effecient on system and really lightweight whille keeping
 it feature rich like adding android apps
 
 # links to pages
-[release notes](md/releases.md) [building the iso/os](md/build-iso.md) [download os](http://karos-isos.tklapp.com:8080/media/)
+[release notes](md/releases.md) [website](https://awooco.github.io/karos-website/) [building the iso/os](md/build-iso.md) [download os](http://karos-isos.tklapp.com:8080/media/)
 
 # download issues
 we have 2 mirrors both slow as heck so just be aware
-
-we are working on ways to make it faster
+we are working on ways to make it faster ^w^
 
 
 # incase installer not showing
